@@ -1,44 +1,12 @@
 {
   "latest": {
-    "version": "2.7.0",
-    "minSupportedVersion": "1.0.0",
-    "publishedAt": "2026-11-16T09:24:48Z",
-    "windows": {
-      "url": "https://github.com/MercanBilgiTeknoloji/Zippux.DeviceHub.Release/releases/download/v2.7.0/DeviceHub-setup-2.7.0.exe",
-      "sha256": "2d9eeb3ab58e1ee0db1d9bb4120082f3b732715230c23d0c4ffa058b828bb35d",
-      "size": 46119120
-    },
-    "ecr": {
-      "version": "1.0.0",
-      "url": "https://github.com/MercanBilgiTeknoloji/Zippux.EcrManager.Release/releases/download/v1.0.0/ecr-app-1.0.0.zip",
-      "sha256": "2575ca4ade033bad6b3f5af8a2ac249a7db33fce3b8ae94420dad142384e2bf4"
-    },
-    "releaseNotes": "DeviceHub Windows kurulum paketi."
-  },
-  "latestMinor": {
-    "version": "2.7.0",
-    "minSupportedVersion": "1.0.0",
-    "publishedAt": "2026-11-16T09:24:48Z",
-    "windows": {
-      "url": "https://github.com/MercanBilgiTeknoloji/Zippux.DeviceHub.Release/releases/download/v2.7.0/DeviceHub-setup-2.7.0.exe",
-      "sha256": "2d9eeb3ab58e1ee0db1d9bb4120082f3b732715230c23d0c4ffa058b828bb35d",
-      "size": 46119120
-    },
-    "ecr": {
-      "version": "1.0.0",
-      "url": "https://github.com/MercanBilgiTeknoloji/Zippux.EcrManager.Release/releases/download/v1.0.0/ecr-app-1.0.0.zip",
-      "sha256": "2575ca4ade033bad6b3f5af8a2ac249a7db33fce3b8ae94420dad142384e2bf4"
-    },
-    "releaseNotes": "DeviceHub Windows kurulum paketi."
-  },
-  "latestRc": {
-    "version": "2.8.0-rc.1",
+    "version": "2.8.0",
     "minSupportedVersion": "2.8.0-rc.1",
-    "publishedAt": "2026-11-27T09:18:59Z",
+    "publishedAt": "2026-11-30T11:47:46Z",
     "windows": {
-      "url": "https://github.com/MercanBilgiTeknoloji/Zippux.DeviceHub.Release/releases/download/v2.8.0-rc.1/DeviceHub-setup-2.8.0-rc.1.exe",
-      "sha256": "d789c961e16e5db81b9a77818fae73e536919ef8a547cc17cfdc009ccc2f120c",
-      "size": 46053928
+      "url": "https://github.com/MercanBilgiTeknoloji/Zippux.DeviceHub.Release/releases/download/v2.8.0/DeviceHub-setup-2.8.0.exe",
+      "sha256": "95f502b60e6bad65d36b3c4f4bc3e0c59d2bd52c0321d3c7a0e541e2c5f2d813",
+      "size": 46067764
     },
     "ecr": {
       "version": "1.0.1",
@@ -46,5 +14,22 @@
       "sha256": "94b2ec2f172e7a3626abb48b9a4dc3d96dbe90afdb0df1e78f4fede434f3004a"
     },
     "releaseNotes": "DeviceHub Windows kurulum paketi."
-  }
+  },
+  "latestMinor": {
+    "version": "2.8.0",
+    "minSupportedVersion": "2.8.0-rc.1",
+    "publishedAt": "2026-11-30T11:47:46Z",
+    "windows": {
+      "url": "https://github.com/MercanBilgiTeknoloji/Zippux.DeviceHub.Release/releases/download/v2.8.0/DeviceHub-setup-2.8.0.exe",
+      "sha256": "95f502b60e6bad65d36b3c4f4bc3e0c59d2bd52c0321d3c7a0e541e2c5f2d813",
+      "size": 46067764
+    },
+    "ecr": {
+      "version": "1.0.1",
+      "url": "https://github.com/MercanBilgiTeknoloji/Zippux.EcrManager.Release/releases/download/v1.0.1/ecr-app-1.0.1.zip",
+      "sha256": "94b2ec2f172e7a3626abb48b9a4dc3d96dbe90afdb0df1e78f4fede434f3004a"
+    },
+    "releaseNotes": "DeviceHub Windows kurulum paketi."
+  },
+  "latestRc": null
 }

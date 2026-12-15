@@ -32,13 +32,13 @@
     "releaseNotes": "DeviceHub Windows kurulum paketi."
   },
   "latestRc": {
-    "version": "2.10.0-rc.5",
+    "version": "2.10.0-rc.6",
     "minSupportedVersion": "2.8.0-rc.1",
-    "publishedAt": "2026-12-15T08:09:06Z",
+    "publishedAt": "2026-12-15T09:04:18Z",
     "windows": {
-      "url": "https://github.com/MercanBilgiTeknoloji/Zippux.DeviceHub.Release/releases/download/v2.10.0-rc.5/DeviceHub-setup-2.10.0-rc.5.exe",
-      "sha256": "239147b8617599957586c574cf9c8a2042c19a3343ae5d2dcde9289486e95396",
-      "size": 46365491
+      "url": "https://github.com/MercanBilgiTeknoloji/Zippux.DeviceHub.Release/releases/download/v2.10.0-rc.6/DeviceHub-setup-2.10.0-rc.6.exe",
+      "sha256": "19c955bf1d65c70edae3038be770e848dcb01ec8c3bba4e3d3778f029462427f",
+      "size": 46366288
     },
     "ecr": {
       "version": "1.1.0",
